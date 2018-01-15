@@ -1,0 +1,1 @@
+Git merge with the master only if there has been a code review.
