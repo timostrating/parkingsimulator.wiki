@@ -1,1 +1,11 @@
-Git merge with the master only if there has been a code review.
+### Definition of done
+
+* Git merge with the master only if there has been a code review.
+* Everything has to be done in English (code/comments).
+* We start this project with extreme programming.
+* We are gonna use MVC.
+* JavaFX is used for the graphical user inteface.
+
+We use scrum for this project, with sprints and daily standups.
+There are a lot of extra things in the backlog which may not all be finished.
+We hope to finish all mandatory tasks + some extras (if there's enough time left). 
