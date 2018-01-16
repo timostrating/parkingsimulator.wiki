@@ -5,6 +5,9 @@
 * We start this project with extreme programming.
 * We are gonna use MVC.
 * JavaFX is used for the graphical user inteface.
+* Package are lowercase
+* Classes are PascalCase
+* Files are camelCase
 
 We use scrum for this project, with sprints and daily standups.
 There are a lot of extra things in the backlog which may not all be finished.
