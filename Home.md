@@ -9,6 +9,13 @@
 * Classes are PascalCase
 * Files are camelCase
 
+### MVC
+
+Naming conventions for MVC classes
+* Models: SingularNoun
+* Controllers: PluralNoun + Controller
+* View: lowercase.fxml
+
 We use scrum for this project, with sprints and daily standups.
 There are a lot of extra things in the backlog which may not all be finished.
 We hope to finish all mandatory tasks + some extras (if there's enough time left). 
