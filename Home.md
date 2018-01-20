@@ -16,6 +16,14 @@ Naming conventions for MVC classes
 * Controllers: PluralNoun + Controller
 * View: lowercase.fxml
 
+### Tools
+
+* We all use IntelliJ IDEA 2017.3+ (Community Edition)
+* JavaFX Scene Builder 8+
+* JRE: 1.8+ 64bit
+* JVM: OpenJDK 64-Bit Server VM by JetBrains
+
+
 We use scrum for this project, with sprints and daily standups.
 There are a lot of extra things in the backlog which may not all be finished.
 We hope to finish all mandatory tasks + some extras (if there's enough time left). 
