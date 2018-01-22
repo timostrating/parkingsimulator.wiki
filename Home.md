@@ -14,7 +14,7 @@
 Naming conventions for MVC classes
 * Models: SingularNoun
 * Controllers: PluralNoun + Controller
-* View: lowercase.fxml
+* View: PluralNoun + View
 
 ### Tools
 
