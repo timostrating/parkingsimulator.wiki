@@ -19,7 +19,7 @@ Naming conventions for MVC classes
 ### Tools
 
 * We all use IntelliJ IDEA 2017.3+ (Community Edition)
-* JavaFX Scene Builder 8+
+* LibGDX
 * JRE: 1.8+ 64bit
 * JVM: OpenJDK 64-Bit Server VM by JetBrains
 
