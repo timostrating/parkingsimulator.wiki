@@ -4,7 +4,7 @@
 * Everything has to be done in English (code/comments).
 * We start this project with extreme programming.
 * We are gonna use MVC.
-* JavaFX is used for the graphical user inteface.
+* We use LibGDX (game library).
 * Package are lowercase
 * Classes are PascalCase
 * Files are camelCase
@@ -18,7 +18,7 @@ Naming conventions for MVC classes
 
 ### Tools
 
-* We all use IntelliJ IDEA 2017.3+ (Community Edition)
+* We all use IntelliJ IDEA 2017.3+
 * LibGDX
 * JRE: 1.8+ 64bit
 * JVM: OpenJDK 64-Bit Server VM by JetBrains
