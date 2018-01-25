@@ -8,6 +8,7 @@
 * Package are lowercase
 * Classes are PascalCase
 * Files are camelCase
+* Use getters and setters when an extra action has to be done in the setter/getter. Otherwise make the variable public
 
 ### MVC
 
